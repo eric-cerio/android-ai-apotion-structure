@@ -1,0 +1,19 @@
+package com.{company}.{app}.{feature}.presentation
+
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+
+/** Stateless. State hoisted. No business logic. Design-system tokens only. */
+@Composable
+fun {Feature}Screen(state: {Feature}UiState, onEvent: ({Feature}Event) -> Unit, modifier: Modifier = Modifier) {
+    when {
+        state.isLoading -> { /* loading */ }
+        state.error != null -> { /* error */ }
+        state.items.isEmpty() -> { /* empty */ }
+        else -> { /* content */ }
+    }
+}
+
+@Preview(name = "Light") @Preview(name = "Dark", uiMode = 0x20)
+@Composable private fun Preview() { /* fake UiState */ }

@@ -1,0 +1,8 @@
+package com.{company}.{app}.{feature}.domain.repository
+
+import kotlinx.coroutines.flow.Flow
+
+interface {Feature}Repository {
+    suspend fun get(id: String): Result<{Feature}>
+    fun stream(): Flow<List<{Feature}>>
+}

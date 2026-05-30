@@ -1,0 +1,12 @@
+package com.{company}.{app}.{feature}.data.repository
+
+import javax.inject.Inject
+
+internal class {Feature}RepositoryImpl @Inject constructor(
+    private val service: {Feature}Service,
+) : {Feature}Repository {
+    override suspend fun get(id: String): Result<{Feature}> = runCatching {
+        service.get(id).toDomain()   // DTO -> domain; never leak DTO
+    }
+    override fun stream() = TODO()
+}

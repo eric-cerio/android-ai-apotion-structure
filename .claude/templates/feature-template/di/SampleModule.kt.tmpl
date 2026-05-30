@@ -1,0 +1,11 @@
+package com.{company}.{app}.{feature}.di
+
+import dagger.Binds
+import dagger.Module
+import dagger.hilt.InstallIn
+import dagger.hilt.components.SingletonComponent
+
+@Module @InstallIn(SingletonComponent::class)
+internal abstract class {Feature}Module {
+    @Binds abstract fun bindRepository(impl: {Feature}RepositoryImpl): {Feature}Repository
+}

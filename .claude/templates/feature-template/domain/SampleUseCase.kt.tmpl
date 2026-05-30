@@ -1,0 +1,10 @@
+package com.{company}.{app}.{feature}.domain.usecase
+
+import javax.inject.Inject
+
+/** One responsibility. Pure. Returns a domain Result. */
+class Get{Feature}UseCase @Inject constructor(
+    private val repository: {Feature}Repository,
+) {
+    suspend operator fun invoke(id: String): Result<{Feature}> = repository.get(id)
+}

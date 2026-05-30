@@ -1,0 +1,12 @@
+# Naming Rules
+- Use case:      `VerbNounUseCase`            e.g. `GetUserProfileUseCase`
+- Repository:    `NounRepository` / `...Impl`  e.g. `UserRepository`, `UserRepositoryImpl`
+- ViewModel:     `ScreenNameViewModel`         e.g. `ProfileViewModel`
+- UI state:      `ScreenNameUiState`           e.g. `ProfileUiState`
+- Screen:        `ScreenNameScreen`            e.g. `ProfileScreen`
+- Route:         `ScreenNameRoute` / `...Destination`
+- DTO:           `NounDto`                     e.g. `UserDto`
+- Mapper:        `NounDto.toDomain()` ext fun
+- Module:        `:feature:profile`, `:core:network`
+- Test:          `unit_givenCondition_expectedResult`
+- Package:       `com.<company>.<app>.<feature>.<layer>`
